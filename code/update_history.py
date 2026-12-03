@@ -82,8 +82,25 @@ def main():
                     old_c = float(body[-1].split(',')[5])
                     ratio = float(x.c.loc[last]) / old_c if old_c > 0 else 1.0
                     if not (LO <= ratio <= HI):
-                        stats['skipped'].append((sym, f'نسبت تعدیل غیرعادی {ratio:.4f}'))
-                        newer = newer.iloc[0:0]
+                        # base-price re-listing: the panel keeps the old part on a ~1000 scale and jumps back to real prices on the gap day.
+                        # The file already has real prices, so convert the pre-gap panel rows back (x 1/ratio) and keep rows from the gap day on.
+                        back, fixed, g = 1.0 / ratio, None, None
+                        gaps = newer.index[newer['gap'].astype(bool)] if 'gap' in newer else []
+                        if len(gaps):
+                            g = gaps[0]
+                            fixed = newer.copy()
+                            pre = fixed.index < g
+                            for col in ('o', 'h', 'l', 'c', 'last'):
+                                fixed.loc[pre, col] = fixed.loc[pre, col] * back
+                            first = float(fixed.c.iloc[0])
+                            if abs(first / old_c - 1) > 0.25 or abs(float(fixed.c.loc[g]) / (float(fixed.c.loc[:g].iloc[-2]) if pre.sum() else old_c) - 1) > 0.25:
+                                fixed = None
+                        if fixed is None:
+                            stats['skipped'].append((sym, f'نسبت تعدیل غیرعادی {ratio:.4f}'))
+                            newer = newer.iloc[0:0]
+                        else:
+                            newer = fixed
+                            stats.setdefault('reconstructed', []).append(sym)
                         ratio = 1.0
                 for d, r in newer.iterrows():
                     if float(r['ntr']) > 0:
@@ -128,6 +145,8 @@ def main():
           f"new_rows={stats['rows']} rescaled={stats['rescaled']} up_to_date={stats['current']} skipped={len(stats['skipped'])}")
     for s in stats['skipped']:
         print('HISTORY_SKIPPED', *s)
+    for s in stats.get('reconstructed', []):
+        print('HISTORY_RECONSTRUCTED', s)
 
 
 if __name__ == '__main__':

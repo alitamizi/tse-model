@@ -25,3 +25,27 @@ fill_from_daily.py 2026-11-17 2026-11-17 appended 725
 fill_from_daily.py 2026-11-18 2026-11-18 appended 719 
 RESTORED /home/claude/multi
 == STEP close
+DATA fetched_at_utc=2026-12-03T06:11:46Z lag=57s session=2026-12-03 appended=0 adjusted=0
+MODEL_ERROR InvalidIndexError('Reindexing only valid with uniquely valued Index objects')
+MARKET شاخص کل 9,390,582 (+2.38٪) | سهم‌های مثبت 84% | صف خرید 573 | صف فروش 24 | ورود پول حقیقی 6,376 میلیارد تومان
+TECH signals 4880 | DIVERGENCES 108 (منفی 108 / مثبت 0 )
+SYNC pushed
+== STEP history
+HISTORY latest_panel_date=2026-11-18 files=776 updated_with_new_rows=0 new_rows=0 rescaled=0 up_to_date=776 skipped=2
+HISTORY_SKIPPED شکبیر نسبت تعدیل غیرعادی 0.0057
+HISTORY_SKIPPED کاریز نسبت تعدیل غیرعادی 0.0439
+== STEP sweep
+!! FAIL sweep (no minute archive for 2026-12-02 yet)
+== STEP eval
+== STEP opt_shadow
+OPT_TODAY 2026-12-02 بدون سیگنال
+OPT_EVAL خرید: n=28 روز=16 درست=68% yn=+0.96% xn=+0.99%
+OPT_EVAL فروش: n=36 روز=20 درست=83% yn=-1.58% xn=-1.07%
+== STEP macro
+== STEP sheet
+MARKET_TILT median buy 0.535 base 0.47 | median sell 0.321 base 0.301
+/home/claude/multi/live_state/reports/signals_2026-11-18.xlsx
+فروش    283
+خنثی    219
+خرید    217
+== STEP save

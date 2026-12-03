@@ -81,7 +81,7 @@ sym,date,n_long,buy_today,sell_today,m_sma,m_macd,m_rsi,m_boll,m_donch,m_ichi,m_
 تجلی,2026-11-18,5,,,long,flat,flat,flat,flat,flat,long,flat,flat,long,flat,flat,flat,flat,long,long,
 تشتاد,2026-11-18,10,,,long,long,flat,flat,long,long,long,long,flat,long,flat,flat,flat,long,long,long,
 تفارس,2026-11-18,9,trendflow,,long,long,flat,flat,long,flat,long,long,flat,long,flat,flat,flat,long,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، OBV، پول حقیقی
-تفیرو,2026-11-18,10,donch,boll,flat,long,flat,sell_today,buy_today,long,long,long,flat,long,flat,long,flat,long,long,long,
+تفیرو,2026-11-18,10,,,flat,long,flat,flat,long,long,long,long,flat,long,flat,long,flat,long,long,long,
 تلیسه,2026-11-18,10,donch,stoch,long,long,flat,flat,buy_today,flat,long,long,sell_today,long,flat,long,flat,long,long,long,واگرایی منفی (سقف بالاتر قیمت): RSI، پول حقیقی
 تماوند,2026-11-18,9,"donch,flow_bp,trendflow",boll,long,long,flat,sell_today,buy_today,flat,long,long,flat,long,flat,buy_today,flat,flat,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، OBV
 تمحرکه,2026-11-18,8,"volbrk,trendflow",,flat,long,flat,flat,flat,long,long,long,flat,long,flat,flat,flat,buy_today,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، OBV
@@ -122,7 +122,7 @@ sym,date,n_long,buy_today,sell_today,m_sma,m_macd,m_rsi,m_boll,m_donch,m_ichi,m_
 ثقزوی,2026-11-18,12,"donch,flow_bp,flow_net,trendflow",boll,long,long,flat,sell_today,buy_today,long,long,long,flat,long,flat,buy_today,buy_today,long,buy_today,long,
 ثمسکن,2026-11-18,11,flow_net,,long,long,flat,flat,long,long,long,long,flat,long,flat,flat,buy_today,long,long,long,
 ثنام,2026-11-18,10,trendflow,,long,long,flat,flat,long,long,long,long,flat,long,flat,flat,flat,long,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، پول حقیقی
-ثنظام,2026-11-18,9,,,long,flat,flat,flat,long,long,long,long,flat,long,flat,flat,flat,long,long,long,
+ثنظام,2026-11-18,7,,"volbrk,trendflow",long,flat,flat,flat,long,long,long,long,flat,long,flat,flat,flat,sell_today,sell_today,long,
 ثنوسا,2026-11-18,11,"flow_bp,trendflow",,long,long,flat,flat,long,long,long,long,flat,long,flat,buy_today,flat,long,buy_today,long,
 ثپردیس,2026-11-18,11,"donch,flow_bp,trendflow",boll,long,long,flat,sell_today,buy_today,long,long,long,flat,long,flat,buy_today,flat,long,buy_today,long,
 جم,2026-11-18,11,,,long,long,flat,flat,long,long,long,long,flat,long,flat,flat,long,long,long,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، پول حقیقی
@@ -369,7 +369,7 @@ sym,date,n_long,buy_today,sell_today,m_sma,m_macd,m_rsi,m_boll,m_donch,m_ichi,m_
 شکام,2026-11-18,11,donch,,long,long,flat,flat,buy_today,long,long,long,flat,long,flat,flat,long,long,long,long,
 شکبیر,2026-11-18,8,,,long,long,flat,flat,long,flat,long,long,flat,long,flat,flat,flat,flat,long,long,
 شکربن,2026-11-18,7,,"sma,ichi",sell_today,long,flat,long,flat,sell_today,long,long,flat,long,flat,flat,flat,flat,long,long,
-شکلر,2026-11-18,11,"macd,donch,trendflow","rsi,boll",long,buy_today,sell_today,sell_today,buy_today,long,long,long,flat,long,flat,flat,long,long,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، پول حقیقی
+شکلر,2026-11-18,3,,"donch,ichi,super,psar,stoch,adx,volbrk,trendflow",long,flat,flat,flat,sell_today,sell_today,sell_today,sell_today,sell_today,sell_today,flat,flat,long,sell_today,sell_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، پول حقیقی
 شگامرن,2026-11-18,10,"flow_bp,trendflow",,long,flat,flat,flat,flat,long,long,long,flat,long,flat,buy_today,long,long,buy_today,long,
 شگستر,2026-11-18,4,adx,"ichi,volbrk,trendflow,obv",long,flat,flat,flat,flat,sell_today,flat,long,long,buy_today,flat,flat,flat,sell_today,sell_today,sell_today,
 شگل,2026-11-18,11,"sma,donch,adx,flow_bp,trendflow",boll,buy_today,long,flat,sell_today,buy_today,long,long,long,flat,buy_today,flat,buy_today,flat,long,buy_today,long,
@@ -617,7 +617,7 @@ sym,date,n_long,buy_today,sell_today,m_sma,m_macd,m_rsi,m_boll,m_donch,m_ichi,m_
 ولشرق,2026-11-18,8,trendflow,"ichi,volbrk",long,flat,flat,flat,flat,sell_today,long,long,long,long,long,flat,long,sell_today,buy_today,flat,
 ولصنم,2026-11-18,11,"donch,flow_bp,flow_net,trendflow",rsi,long,long,sell_today,flat,buy_today,flat,long,long,long,long,flat,buy_today,buy_today,flat,buy_today,long,
 ولغدر,2026-11-18,10,,stoch,long,long,flat,flat,long,flat,long,long,sell_today,long,flat,flat,long,long,long,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD
-ولقمان,2026-11-18,9,"macd,donch,ichi,super",boll,long,buy_today,flat,sell_today,buy_today,buy_today,buy_today,long,long,long,flat,flat,flat,flat,long,flat,واگرایی منفی (سقف بالاتر قیمت): MACD، OBV، پول حقیقی
+ولقمان,2026-11-18,5,,ichi,long,flat,flat,flat,flat,sell_today,flat,long,long,long,flat,flat,flat,flat,long,flat,واگرایی منفی (سقف بالاتر قیمت): MACD، OBV، پول حقیقی
 ولملت,2026-11-18,5,flow_net,"ichi,adx,volbrk,trendflow",long,flat,long,flat,flat,sell_today,flat,flat,long,sell_today,long,flat,buy_today,sell_today,sell_today,flat,
 ولنوین,2026-11-18,12,"donch,super,flow_bp,volbrk,trendflow",boll,long,long,flat,sell_today,buy_today,long,buy_today,long,flat,long,flat,buy_today,long,buy_today,buy_today,long,
 ولپارس,2026-11-18,12,"donch,flow_bp,flow_net,trendflow",,long,long,flat,flat,buy_today,long,long,long,flat,long,flat,buy_today,buy_today,long,buy_today,long,
@@ -732,7 +732,7 @@ sym,date,n_long,buy_today,sell_today,m_sma,m_macd,m_rsi,m_boll,m_donch,m_ichi,m_
 کوثر,2026-11-18,11,"donch,flow_bp,trendflow","rsi,boll",long,long,sell_today,sell_today,buy_today,long,long,long,long,long,flat,buy_today,flat,flat,buy_today,long,
 کورز,2026-11-18,5,obv,adx,flat,long,long,long,flat,flat,long,flat,flat,sell_today,flat,flat,flat,flat,flat,buy_today,
 کویر,2026-11-18,8,,"sma,stoch",sell_today,long,flat,flat,long,long,long,long,sell_today,long,flat,flat,flat,flat,long,long,واگرایی منفی (سقف بالاتر قیمت): MACD، OBV، پول حقیقی
-کپارس,2026-11-18,11,trendflow,,long,long,flat,flat,long,long,long,long,flat,long,flat,flat,long,long,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، پول حقیقی
+کپارس,2026-11-18,11,trendflow,,long,long,flat,flat,long,long,long,long,flat,long,flat,flat,long,long,buy_today,long,واگرایی منفی (سقف بالاتر قیمت): RSI، MACD، OBV، پول حقیقی
 کپرور,2026-11-18,8,,,long,flat,flat,flat,long,flat,long,long,flat,long,flat,flat,flat,long,long,long,
 کپشیر,2026-11-18,3,stoch,"ichi,volbrk,trendflow,obv",long,flat,flat,flat,flat,sell_today,flat,flat,buy_today,long,flat,flat,flat,sell_today,sell_today,sell_today,
 کچاد,2026-11-18,9,"flow_net,volbrk,trendflow",,long,long,flat,long,flat,flat,long,long,flat,flat,flat,flat,buy_today,buy_today,buy_today,long,

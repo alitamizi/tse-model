@@ -2,9 +2,32 @@ import sys, os, numpy as np, pandas as pd
 sys.argv=[sys.argv[0]]+sys.argv[1:]
 day=sys.argv[1]
 import live
-a=pd.read_csv(f'live_state/tse-data/archive/{day}.csv.xz')
+import glob, io, lzma, zlib
+AR = 'live_state/tse-data/archive'
+def read_arch(path):
+    """read an archive csv (.xz, or .gz that may be damaged: bad members are skipped)"""
+    raw = open(path, 'rb').read()
+    if path.endswith('.xz'): return pd.read_csv(io.BytesIO(lzma.decompress(raw)))
+    out, pos = [], 0
+    while pos < len(raw):
+        d = zlib.decompressobj(31)
+        try:
+            c = d.decompress(raw[pos:])
+            if not d.eof: raise zlib.error('trunc')
+            out.append(c); pos = len(raw) - len(d.unused_data); continue
+        except zlib.error: pass
+        nxt = raw.find(b'\x1f\x8b\x08', pos + 1)
+        if nxt < 0: break
+        pos = nxt
+    return pd.read_csv(io.BytesIO(b''.join(out)), on_bad_lines='skip')
+main = [p for p in (f'{AR}/{day}.csv.xz', f'{AR}/{day}.csv.gz') if os.path.exists(p)][0]
+a = read_arch(main)
 a=a.sort_values('زمان دریافت').groupby('insCode').last().reset_index()
-st=pd.read_csv(f'live_state/tse-data/archive/{day}_static.csv.xz').drop(columns=['نماد'])
+sp = f'{AR}/{day}_static.csv.xz'
+if not os.path.exists(sp):   # static is written at the end of the day; use the nearest earlier one (share counts change rarely)
+    prev = sorted(p for p in glob.glob(f'{AR}/*_static.csv.xz') if os.path.basename(p)[:10] < day)
+    sp = prev[-1]; print('static fallback', os.path.basename(sp))
+st = read_arch(sp).drop(columns=['نماد'])
 s=a.merge(st,on='insCode',how='left')
 s['زمان آخرین معامله']=day+'T'+s['زمان آخرین معامله'].astype(str)+'+03:30'
 v=lambda c: pd.to_numeric(s[c],errors='coerce')

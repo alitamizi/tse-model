@@ -34,7 +34,7 @@ def restore():
         N = pd.read_pickle(os.path.join(REPO, 'state', 'panel_base', 'N.pkl.xz'))
         pd.to_pickle((X, N), os.path.join(RUN, 'panel.pkl'))
     base = open(os.path.join(REPO, 'state', 'panel_base', 'base_date.txt')).read().strip()
-    arch = {os.path.basename(p)[:10] for p in glob.glob(os.path.join(td, 'archive', '20??-??-??.csv.xz'))}
+    arch = {os.path.basename(p)[:10] for e in ('xz', 'gz') for p in glob.glob(os.path.join(td, 'archive', '20??-??-??.csv.' + e))}
     saved = {os.path.basename(p)[:10] for p in glob.glob(os.path.join(REPO, 'state', 'daily', '20??-??-??.csv'))}
     for d in sorted(d for d in arch | saved if d > base):
         # minute archive first; a day without archive is filled from the saved end-of-day rows, so later days are not mis-adjusted

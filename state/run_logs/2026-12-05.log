@@ -58,3 +58,5 @@ MARKET_TILT median buy 0.501 base 0.47 | median sell 0.432 base 0.301
 خرید    255
 خنثی    178
 == STEP save
+PUSH 0
+== DONE 2026-12-05  report=/home/claude/multi/live_state/reports/signals_2026-12-05.xlsx

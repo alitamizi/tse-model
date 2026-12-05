@@ -37,3 +37,24 @@ fill_from_daily.py 2026-12-03 2026-12-03 appended 1
 catchup.py 2026-12-05 2026-12-05 00:00:00 704 3 
 RESTORED /home/claude/multi
 == STEP close
+DATA fetched_at_utc=2026-12-05T10:00:26Z lag=299s session=2026-12-05 appended=0 adjusted=0
+MARKET شاخص کل 9,543,617 (+1.63٪) | سهم‌های مثبت 75% | صف خرید 515 | صف فروش 130 | ورود پول حقیقی 12,658 میلیارد تومان
+TECH signals 4422 | DIVERGENCES 103 (منفی 101 / مثبت 2 )
+SYNC pushed
+== STEP history
+HISTORY latest_panel_date=2026-12-05 files=776 updated_with_new_rows=704 new_rows=704 rescaled=3 up_to_date=72 skipped=0
+== STEP sweep
+21 checkpoints logged, 281 rows
+== STEP eval
+== STEP opt_shadow
+OPT_TODAY 2026-12-05 خرید طعام (+0.33) | فروش کاریس (-0.40)
+OPT_EVAL خرید: n=28 روز=16 درست=68% yn=+0.96% xn=+0.99%
+OPT_EVAL فروش: n=39 روز=21 درست=79% yn=-1.30% xn=-1.06%
+== STEP macro
+== STEP sheet
+MARKET_TILT median buy 0.501 base 0.47 | median sell 0.432 base 0.301
+/home/claude/multi/live_state/reports/signals_2026-12-05.xlsx
+فروش    271
+خرید    255
+خنثی    178
+== STEP save

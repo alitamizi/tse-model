@@ -24,6 +24,7 @@ step eval; python3 eval_decisions.py > /dev/null || fail eval_decisions; python3
 step opt_shadow; timeout 600 python3 opt_shadow.py $DAY | grep -E "^OPT_" || fail opt_shadow
 step macro; python3 macro_regime.py > /dev/null || fail macro_regime
 step sheet; timeout 1500 python3 daily_sheet.py | grep -E "MARKET_TILT|xlsx|^خرید|^فروش|^خنثی" || fail daily_sheet
+step high_conf; timeout 600 python3 high_conf.py $DAY | grep -E "^HC_" || fail high_conf
 if [ "$(TZ=Asia/Tehran date +%u)" = "3" ]; then step retrain; python3 five_final.py > /dev/null && python3 calib_five.py > /dev/null || fail retrain; fi
 step save; cd $REPO && python3 code/bootstrap.py save "after-market $DAY" | tail -1 || fail save
 echo "== DONE $DAY  report=$RUN/live_state/reports/signals_$DAY.xlsx"

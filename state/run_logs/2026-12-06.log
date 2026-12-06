@@ -38,3 +38,34 @@ catchup.py 2026-12-05 2026-12-05 00:00:00 704 3
 catchup.py 2026-12-06 2026-12-06 00:00:00 707 4 
 RESTORED /home/claude/multi
 == STEP close
+DATA fetched_at_utc=2026-12-06T10:22:17Z lag=152s session=2026-12-06 appended=0 adjusted=0
+MARKET شاخص کل 9,619,064 (+0.79٪) | سهم‌های مثبت 72% | صف خرید 598 | صف فروش 71 | ورود پول حقیقی 15,050 میلیارد تومان
+TECH signals 4506 | DIVERGENCES 106 (منفی 104 / مثبت 2 )
+SYNC pushed
+== STEP history
+HISTORY latest_panel_date=2026-12-06 files=776 updated_with_new_rows=707 new_rows=707 rescaled=4 up_to_date=69 skipped=0
+== STEP sweep
+21 checkpoints logged, 271 rows
+== STEP eval
+== STEP opt_shadow
+OPT_TODAY 2026-12-06 فروش فرابورس (-0.30)
+OPT_EVAL خرید: n=29 روز=17 درست=69% yn=+0.99% xn=+0.99%
+OPT_EVAL فروش: n=40 روز=22 درست=78% yn=-1.25% xn=-1.03%
+== STEP macro
+== STEP sheet
+MARKET_TILT median buy 0.53 base 0.47 | median sell 0.383 base 0.301
+/home/claude/multi/live_state/reports/signals_2026-12-06.xlsx
+فروش    268
+خرید    234
+خنثی    205
+== STEP high_conf
+HC_OPT_SELL today: فرابورس(-0.30)
+HC_OPT_SELL track: کل n=40 درست=78% | ۲۰ روز اخیر n=36 درست=78% xn=-1.03% ← اطمینان بالا
+HC_BUY10 today fillable: — | locked(queue): قصفها
+HC_BUY10 fillable track: کل n=18 درست=72% | ۲۰ روز اخیر n=18 درست=72% 
+HC_BUY10 locked   track: کل n=86 درست=74% | ۲۰ روز اخیر n=56 درست=66% 
+HC_QUEUE_CONT track x1>0: کل n=842 درست=84% | ۲۰ روز اخیر n=548 درست=85% x1=+1.47% (قابل خرید در پایانی نیست) ← اطمینان بالا
+HC_STRONG_FREE track x1>0: کل n=640 درست=52% | ۲۰ روز اخیر n=457 درست=53% x1=-0.09%
+HC_QUEUE_CONT today (29): الکتروماد فخوز فاذر ومپنا بمپنا وسپهر تکنار گدنا شمس وملل وکادو شهر چکاپا وثنو نیشکر
+HC_STRONG_FREE today (21): وکغدیر وپست نان البرز فاسمین ولپارس دکپسول زفجر اپال پتوسعه ریشمک ثالوند وفردا امین خچرخش
+== STEP save

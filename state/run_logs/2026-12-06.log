@@ -69,3 +69,5 @@ HC_STRONG_FREE track x1>0: کل n=640 درست=52% | ۲۰ روز اخیر n=457 
 HC_QUEUE_CONT today (29): الکتروماد فخوز فاذر ومپنا بمپنا وسپهر تکنار گدنا شمس وملل وکادو شهر چکاپا وثنو نیشکر
 HC_STRONG_FREE today (21): وکغدیر وپست نان البرز فاسمین ولپارس دکپسول زفجر اپال پتوسعه ریشمک ثالوند وفردا امین خچرخش
 == STEP save
+PUSH 0
+== DONE 2026-12-06  report=/home/claude/multi/live_state/reports/signals_2026-12-06.xlsx

@@ -39,10 +39,32 @@ def num(v, r3=False):
     return repr(round(v, 3) if r3 else v)
 
 
-def fmt_row(d, r):
+def raw_closes():
+    """official unadjusted close of the latest session per symbol: {norm(sym): (YYYY-MM-DD, close)} from tse-data latest.csv"""
+    import csv
+    path = os.environ.get('LATEST_CSV', 'live_state/tse-data/data/latest.csv')
+    out = {}
+    try:
+        for r in csv.DictReader(open(path, encoding='utf-8-sig')):
+            try:
+                out[norm(r['نماد'])] = (r['زمان آخرین معامله'][:10], float(r['قیمت پایانی']))
+            except (KeyError, ValueError):
+                pass
+    except OSError:
+        pass
+    return out
+
+
+RAW = {}
+
+
+def fmt_row(d, r, sym=None, ncols=13):
     out = [d.strftime('%Y-%m-%d'), str(r['jdate'])]
     for c in COLS[2:]:
         out.append(num(r[SRC[c]], c in ROUND3))
+    if ncols > 13:
+        rc = RAW.get(norm(sym or ''))
+        out.append(repr(rc[1]) if rc and rc[0] == d.strftime('%Y-%m-%d') else '')
     return ','.join(out)
 
 
@@ -56,6 +78,7 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
     X, _ = pd.read_pickle(args[0] if args else 'panel.pkl')
+    RAW.update(raw_closes())
     by = {norm(k): k for k in X}
     latest = max(x.index[-1] for x in X.values())
     stats = dict(files=0, appended=0, rows=0, rescaled=0, skipped=[], current=0)
@@ -104,7 +127,7 @@ def main():
                         ratio = 1.0
                 for d, r in newer.iterrows():
                     if float(r['ntr']) > 0:
-                        new_lines.append(fmt_row(d, r))
+                        new_lines.append(fmt_row(d, r, sym, len(header.split(','))))
             if abs(ratio - 1) > TOL:
                 rescaled = []
                 for l in body:

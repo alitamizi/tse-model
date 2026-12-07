@@ -489,3 +489,5 @@ HC_STRONG_FREE track x1>0: کل n=661 درست=52% | ۲۰ روز اخیر n=446 
 HC_QUEUE_CONT today (29): فاذر وسپهر شساخت حفارس تایرا ومپنا بمپنا خیمن سکرما پکرمان وشهر شهر وکادو ومشان شجم
 HC_STRONG_FREE today (19): دزاگرس الکتروماد شکام فوکا دحاوی فرآور داتام واتی وتعاون وثخوز اخشان وایرا لپیام مهر ما
 == STEP save
+PUSH 0
+== DONE 2026-12-07  report=/home/claude/multi/live_state/reports/signals_2026-12-07.xlsx

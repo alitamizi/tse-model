@@ -106,6 +106,32 @@ def main():
         else:
             new_body = [l + ',' + (repr(float(raw_close[l.split(',')[0]])) if l.split(',')[0] in raw_close else '') for l in body]
             header = header + ',' + NEW
+        # symbols outside the panel (last row has no buyer-power value): continue them from the raw data
+        cols = header.split(',')
+        ci = cols.index(NEW)
+        last_p = new_body[-1].split(',') if new_body else None
+        if last_p and last_p[10] == '' and last_p[0] < raw['date'].iloc[-1] and last_p[ci] != '':
+            newer = raw[raw['date'] > last_p[0]].reset_index(drop=True)
+            prev_raw = float(last_p[ci])
+            y0 = float(newer['yesterday'].iloc[0])
+            r0 = y0 / prev_raw if prev_raw > 0 and y0 > 0 else 1.0
+            if abs(r0 - 1) > TOL and 0.05 <= r0 <= 2.0:      # corporate action between file end and first new day
+                fixed = []
+                for l in new_body:
+                    q = l.split(',')
+                    for i in (2, 3, 4, 5, 6):
+                        if q[i] != '':
+                            q[i] = repr(round(float(q[i]) * r0, 3))
+                    fixed.append(','.join(q))
+                new_body = fixed
+            adj_new = adjusted(pd.concat([pd.DataFrame([{'date': last_p[0], 'first': 0, 'max': 0, 'min': 0, 'close': prev_raw, 'last': 0,
+                                                         'yesterday': prev_raw, 'volume': 0, 'value': 0, 'trades': 0}]), newer], ignore_index=True)).iloc[1:]
+            for k, r in adj_new.reset_index(drop=True).iterrows():
+                d = datetime.date.fromisoformat(r['date'])
+                new_body.append(','.join([r['date'], g2j(d), repr(r['first']), repr(r['max']), repr(r['min']), repr(r['close']), repr(r['last']),
+                                          repr(float(r['volume'])), repr(float(r['value'])), repr(float(r['trades'])), '', '', '',
+                                          repr(float(newer['close'].iloc[k]))]))
+            extended += 1
         if new_body != body or header != ls[0]:
             extended += 1
             if not dry:

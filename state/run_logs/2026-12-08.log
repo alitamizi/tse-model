@@ -40,3 +40,40 @@ catchup.py 2026-12-07 2026-12-07 00:00:00 712 1
 catchup.py 2026-12-08 2026-12-08 00:00:00 717 3 
 RESTORED /home/claude/multi
 == STEP close
+DATA fetched_at_utc=2026-12-08T12:59:44Z lag=111s session=2026-12-08 appended=0 adjusted=0
+MARKET شاخص کل 9,792,161 (-0.22٪) | سهم‌های مثبت 63% | صف خرید 442 | صف فروش 209 | ورود پول حقیقی 11,784 میلیارد تومان
+TECH signals 4454 | DIVERGENCES 113 (منفی 111 / مثبت 2 )
+SYNC pushed
+== STEP history_raw
+HISTORY_RAW built=4 extended_with_raw_close=0 skipped=0
+HISTORY_RAW_BUILT بکاب2 2026-07-14 4
+HISTORY_RAW_BUILT ولیوبانک 2026-11-01 1
+HISTORY_RAW_BUILT کیمازی2 2026-09-26 2
+HISTORY_RAW_BUILT آسان4 2026-02-03 1
+== STEP history
+HISTORY latest_panel_date=2026-12-08 files=2384 updated_with_new_rows=717 new_rows=717 rescaled=3 up_to_date=1667 skipped=0
+== STEP sweep
+21 checkpoints logged, 374 rows
+== STEP eval
+== STEP opt_shadow
+OPT_TODAY 2026-12-08 خرید تاصیکو (+0.30) | خرید خودرو (+0.29) | فروش هم تراز (-0.28)
+OPT_EVAL خرید: n=31 روز=18 درست=65% yn=+0.87% xn=+0.94%
+OPT_EVAL فروش: n=44 روز=24 درست=77% yn=-1.12% xn=-0.89%
+== STEP macro
+== STEP sheet
+MARKET_TILT median buy 0.556 base 0.47 | median sell 0.298 base 0.301
+/home/claude/multi/live_state/reports/signals_2026-12-08.xlsx
+فروش    256
+خرید    243
+خنثی    218
+== STEP high_conf
+HC_OPT_SELL today: هم تراز(-0.28)
+HC_OPT_SELL track: کل n=44 درست=77% | ۲۰ روز اخیر n=37 درست=76% xn=-0.89% ← اطمینان بالا
+HC_BUY10 today fillable: — | locked(queue): —
+HC_BUY10 fillable track: کل n=18 درست=72% | ۲۰ روز اخیر n=18 درست=72% 
+HC_BUY10 locked   track: کل n=88 درست=74% | ۲۰ روز اخیر n=51 درست=67% 
+HC_QUEUE_CONT track x1>0: کل n=900 درست=84% | ۲۰ روز اخیر n=574 درست=84% x1=+1.39% (قابل خرید در پایانی نیست) ← اطمینان بالا
+HC_STRONG_FREE track x1>0: کل n=680 درست=51% | ۲۰ روز اخیر n=449 درست=52% x1=-0.16%
+HC_QUEUE_CONT today (36): توسن پکرمان وشهر تایرا نان الکتروماد پلوله بمپنا شساخت سپیدار ومپنا پتوسعه شهر خنور شسینا
+HC_STRONG_FREE today (17): گدنا بهامرز وسپهر البرز لخزر فوکا بتهران دکپسول قشرین وپست وتعاون پارتا اخشان تاتمس تملت
+== STEP save

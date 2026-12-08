@@ -77,3 +77,5 @@ HC_STRONG_FREE track x1>0: کل n=680 درست=51% | ۲۰ روز اخیر n=449 
 HC_QUEUE_CONT today (36): توسن پکرمان وشهر تایرا نان الکتروماد پلوله بمپنا شساخت سپیدار ومپنا پتوسعه شهر خنور شسینا
 HC_STRONG_FREE today (17): گدنا بهامرز وسپهر البرز لخزر فوکا بتهران دکپسول قشرین وپست وتعاون پارتا اخشان تاتمس تملت
 == STEP save
+PUSH 0
+== DONE 2026-12-08  report=/home/claude/multi/live_state/reports/signals_2026-12-08.xlsx

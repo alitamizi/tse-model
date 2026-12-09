@@ -41,3 +41,61 @@ catchup.py 2026-12-08 2026-12-08 00:00:00 717 3
 catchup.py 2026-12-09 2026-12-09 00:00:00 717 2 
 RESTORED /home/claude/multi
 == STEP close
+DATA fetched_at_utc=2026-12-09T10:03:20Z lag=192s session=2026-12-09 appended=0 adjusted=0
+MARKET شاخص کل 9,930,286 (+1.41٪) | سهم‌های مثبت 76% | صف خرید 611 | صف فروش 85 | ورود پول حقیقی 17,262 میلیارد تومان
+TECH signals 4467 | DIVERGENCES 104 (منفی 103 / مثبت 1 )
+SYNC pushed
+== STEP history_raw
+HISTORY_RAW built=25 extended_with_raw_close=1053 skipped=0
+HISTORY_RAW_BUILT سنفت061 2025-07-23 9
+HISTORY_RAW_BUILT همراه2 2014-09-01 184
+HISTORY_RAW_BUILT دپارس2 2020-01-19 57
+HISTORY_RAW_BUILT وارس2 2014-06-11 35
+HISTORY_RAW_BUILT شتران2 2016-11-27 218
+HISTORY_RAW_BUILT دفارا2 2016-12-19 64
+HISTORY_RAW_BUILT وصنا2 2014-11-08 28
+HISTORY_RAW_BUILT مدال 2026-11-08 1
+HISTORY_RAW_BUILT پا ر 58 2013-08-07 221
+HISTORY_RAW_BUILT پا ر 57 2013-08-07 241
+HISTORY_RAW_BUILT پا ر 59 2013-08-07 220
+HISTORY_RAW_BUILT جم پیلن2 2019-09-17 103
+HISTORY_RAW_BUILT پا ر 60 2013-08-11 233
+HISTORY_RAW_BUILT پا ر 2 2013-08-11 230
+HISTORY_RAW_BUILT پا ر 1 2013-08-07 239
+HISTORY_RAW_BUILT کم ر 57 2013-09-22 51
+HISTORY_RAW_BUILT کم ر 58 2013-10-01 54
+HISTORY_RAW_BUILT کم ر 60 2013-12-16 64
+HISTORY_RAW_BUILT کم ر 3 2013-10-22 56
+HISTORY_RAW_BUILT کم ر 59 2013-10-01 53
+HISTORY_RAW_BUILT کم ر 4 2013-10-22 58
+HISTORY_RAW_BUILT کم ر 1 2013-12-16 60
+HISTORY_RAW_BUILT کم ر 2 2015-09-21 56
+HISTORY_RAW_BUILT کم ر 5 2013-10-22 60
+HISTORY_RAW_BUILT عغدیر8 2026-03-18 4
+== STEP history
+HISTORY latest_panel_date=2026-12-09 files=2409 updated_with_new_rows=717 new_rows=717 rescaled=2 up_to_date=1692 skipped=0
+== STEP sweep
+21 checkpoints logged, 180 rows
+== STEP eval
+== STEP opt_shadow
+OPT_TODAY 2026-12-09 خرید خساپا (+0.36) | خرید خبهمن (+0.26) | فروش توان (-0.30)
+OPT_EVAL خرید: n=33 روز=19 درست=67% yn=+0.96% xn=+0.87%
+OPT_EVAL فروش: n=45 روز=25 درست=76% yn=-1.06% xn=-0.89%
+== STEP macro
+== STEP sheet
+MARKET_TILT median buy 0.553 base 0.47 | median sell 0.302 base 0.301
+/home/claude/multi/live_state/reports/signals_2026-12-09.xlsx
+خرید    273
+خنثی    237
+فروش    207
+== STEP high_conf
+HC_OPT_SELL today: توان(-0.30)
+HC_OPT_SELL track: کل n=45 درست=76% | ۲۰ روز اخیر n=37 درست=73% xn=-0.89% ← اطمینان بالا
+HC_BUY10 today fillable: قتربت کترام | locked(queue): سیسکو فرآور فنآوا قتربت کطبس
+HC_BUY10 fillable track: کل n=18 درست=72% | ۲۰ روز اخیر n=18 درست=72% 
+HC_BUY10 locked   track: کل n=88 درست=74% | ۲۰ روز اخیر n=51 درست=67% 
+HC_QUEUE_CONT track x1>0: کل n=936 درست=84% | ۲۰ روز اخیر n=596 درست=84% x1=+1.34% (قابل خرید در پایانی نیست) ← اطمینان بالا
+HC_STRONG_FREE track x1>0: کل n=697 درست=51% | ۲۰ روز اخیر n=451 درست=51% x1=-0.19%
+HC_QUEUE_CONT today (40): پکرمان غزر ومپنا چکاپا ومشان اخشان بمپنا توسن فخاس سپیدار گدنا نان بهامرز شساخت پتایر
+HC_STRONG_FREE today (12): وپست اتکاسا وتعاون فرآور پارتا آواپارس وفردا فجوش خفناور مهر تملت وشمال
+== STEP retrain
